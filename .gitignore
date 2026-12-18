@@ -1,0 +1,116 @@
+# Environment and Secrets
+.env
+.env.*
+!.env.example
+!.env.template
+
+# Firebase Configuration
+playbit/android/app/google-services.json
+playbit/ios/Runner/GoogleService-Info.plist
+
+# Keystores and Signing Credentials
+*.keystore
+*.jks
+*.key.properties
+key.properties
+
+# IDE and Editor
+.vscode/
+.idea/
+*.iml
+*.iws
+*.ipr
+*.swp
+*.swo
+*~
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+
+# Operating System
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+
+# Flutter and Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/doc/api/
+ios/Flutter/.last_build_id
+**/Flutter/Flutter.podspec
+flutter_*.so
+flutter_*.zip
+flutter_*.tar.gz
+
+# Android
+local.properties
+.gradle/
+*.gradle.bak
+android/gradlew.bat
+/android/app/debug/
+/android/app/profile/
+/android/app/release/
+
+# iOS
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/ephemeral/
+ios/Runner.xcworkspace/
+ios/Flutter/Generated.xcconfig
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+env/
+venv/
+.venv/
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+flutter_*.log
+
+# Compiled and Binary Files
+*.o
+*.so
+*.a
+*.dylib
+*.dll
+*.exe
+*.out
+
+# Generated Dart Files
+.generated.dart
+*.g.dart
+
+# Local Development Configuration
+local_config.json
+user_config.json
+
+# Machine-Specific Files
+*.sublime-project
+*.sublime-workspace
+
+# Keep shared VS Code workspace configuration
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
