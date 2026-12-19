@@ -32,7 +32,7 @@ Playbit combines real-time multiplayer, player presence, authentication, and gam
 <table align="center">
   <tr>
     <td align="center" width="50%">
-      <video src="https://github.com/user-attachments/assets/13d70bfb-78f4-4d57-a169-067f1f0b7b47" autoplay loop muted playsinline width="60%"></video>
+      <video src="https://github.com/user-attachments/assets/e5235673-8095-4180-99ac-28251ad70005" autoplay loop muted playsinline width="60%"></video>
     </td>
     <td align="center" width="50%">
       <img src="docs/example_01.png" width="60%" alt="Playbit mobile application screenshot">
